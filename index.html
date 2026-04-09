@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personenkonstellation - Unterm Birnbaum</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --accent-color: #8b4513; /* Birnbaum-Braun */
+            --bg-color: #f4f1ea;
+            --text-color: #333;
+            --card-bg: #ffffff;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 0;
+            border-bottom: 2px solid var(--accent-color);
+            margin-bottom: 30px;
+        }
+
+        h1 { margin: 0; color: var(--primary-color); }
+        h2 { border-left: 5px solid var(--accent-color); padding-left: 10px; margin-top: 40px; }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent-color);
+        }
+
+        .name {
+            font-weight: bold;
+            font-size: 1.2em;
+            color: var(--accent-color);
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        .details {
+            margin: 0;
+            padding: 0;
+            list-style-type: square;
+            padding-left: 20px;
+            font-size: 0.95em;
+        }
+
+        .role-tag {
+            font-size: 0.8em;
+            text-transform: uppercase;
+            color: #777;
+            display: block;
+            margin-bottom: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>Unterm Birnbaum</h1>
+        <p>Theodor Fontane - Personenkonstellation</p>
+    </header>
+
+    <h2>Die Hauptakteure</h2>
+    <div class="grid">
+        <div class="card">
+            <span class="role-tag">Protagonist</span>
+            <span class="name">Abel Hradschek</span>
+            <ul class="details">
+                <li>Besitzer eines Gasthofs und verschuldet durch Spielsucht.</li>
+                <li>Hinterlistiger Planer des Mordes an Szulski, um seine Finanzen zu retten.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <span class="role-tag">Ehefrau / Mitwisserin</span>
+            <span class="name">Ursula Hradschek</span>
+            <ul class="details">
+                <li>Religiös und moralisch schwächer als ihr Mann; leidet unter Schuldgefühlen.</li>
+                <li>Unterstützt Abel bei der Inszenierung des "Unfalls", stirbt später an den psychischen Folgen.</li>
+            </ul>
+        </div>
+    </div>
+
+    <h2>Umfeld & Opfer</h2>
+    <div class="grid">
+        <div class="card">
+            <span class="role-tag">Opfer</span>
+            <span class="name">Staschek Szulski</span>
+            <ul class="details">
+                <li>Polnischer Handlungsreisender, der Schulden bei Hradschek eintreiben will.</li>
+                <li>Wird von Hradschek ermordet und im Keller (bzw. unterm Birnbaum) vergraben.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <span class="role-tag">Nachbarin</span>
+            <span class="name">Mutter Jeschke</span>
+            <ul class="details">
+                <li>Alte, abergläubische Nachbarin mit scharfem Beobachtungssinn.</li>
+                <li>Gilt im Dorf als eine Art Hexe und sät erste Zweifel an Hradscheks Unschuld.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <span class="role-tag">Dienstmagd</span>
+            <span class="name">Eline</span>
+            <ul class="details">
+                <li>Arbeitet im Haushalt der Hradscheks.</li>
+                <li>Bemerkt die seltsamen Vorgänge im Haus nach Szulskis Verschwinden.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <span class="role-tag">Hausknecht</span>
+            <span class="name">Jakob</span>
+            <ul class="details">
+                <li>Einfacher Arbeiter im Gasthof.</li>
+                <li>Wird von Hradschek oft als Zeuge für belanglose Dinge instrumentalisiert.</li>
+            </ul>
+        </div>
+    </div>
+
+    <h2>Justiz & Dorfgesellschaft</h2>
+    <div class="grid">
+        <div class="card">
+            <span class="role-tag">Justizrat</span>
+            <span class="name">Vowinkel</span>
+            <ul class="details">
+                <li>Leitet die erste Untersuchung gegen Hradschek.</li>
+                <li>Lässt sich durch Hradscheks geschickte Täuschung (der falsche Fund im Keller) beirren.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <span class="role-tag">Pastor</span>
+            <span class="name">Eccelius</span>
+            <ul class="details">
+                <li>Vertreter der Kirche im Dorf Tschechin.</li>
+                <li>Versucht Ursula geistlichen Beistand zu leisten, erkennt aber nicht das volle Ausmaß des Verbrechens.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <span class="role-tag">Schulze</span>
+            <span class="name">Woytasch</span>
+            <ul class="details">
+                <li>Der Dorfvorsteher von Tschechin.</li>
+                <li>Repräsentiert die dörfliche Ordnung und ist bei den Durchsuchungen anwesend.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <span class="role-tag">Gendarm</span>
+            <span class="name">Geelhaar</span>
+            <ul class="details">
+                <li>Polizeiliche Ermittlungsperson vor Ort.</li>
+                <li>Beteiligt sich an der Suche nach dem vermissten Szulski.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <span class="role-tag">Arzt</span>
+            <span class="name">Dr. Miethke</span>
+            <ul class="details">
+                <li>Stellt den Tod von Ursula Hradschek fest.</li>
+                <li>Repräsentiert die wissenschaftlich-rationale Sicht im Dorf.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <span class="role-tag">Nachbar</span>
+            <span class="name">Kunicke</span>
+            <ul class="details">
+                <li>Ein wohlhabender Bauer aus der Nachbarschaft.</li>
+                <li>Teil der Stammtischrunde, die über die Ereignisse klatscht.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <span class="role-tag">Bürger</span>
+            <span class="name">Quispel</span>
+            <ul class="details">
+                <li>Ein Dorfbewohner, der oft im Gasthof verkehrt.</li>
+                <li>Spiegelt die öffentliche Meinung und das Misstrauen im Dorf wider.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <span class="role-tag">Verwandte</span>
+            <span class="name">Liddy</span>
+            <ul class="details">
+                <li>Nichte von Ursula, die später im Buch auftaucht.</li>
+                <li>Bringt eine neue Dynamik in das einsame Haus nach Ursulas Tod.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <span class="role-tag">Ehemaliger Besitzer</span>
+            <span class="name">Der alte Hradschek</span>
+            <ul class="details">
+                <li>Abels Vater, der den Gasthof begründete.</li>
+                <li>Wird erwähnt, um die Familiengeschichte und den sozialen Abstieg zu verdeutlichen.</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
